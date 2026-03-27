@@ -16,8 +16,8 @@ import frc.robot.Constants.DriveConstants;
 public class DriveSubsystem extends SubsystemBase {
 
   // SparkMax motor kontrolcüleri (kBrushed = CIM gibi fırçalı motor, kBrushless = NEO için değiştir)
-  private final SparkMax m_leftMotor = new SparkMax(DriveConstants.kLeftMotorPort, MotorType.kBrushless);
-  private final SparkMax m_rightMotor = new SparkMax(DriveConstants.kRightMotorPort, MotorType.kBrushless);
+  private final SparkMax m_leftMotor = new SparkMax(DriveConstants.kLeftMotorPort, MotorType.kBrushed);
+  private final SparkMax m_rightMotor = new SparkMax(DriveConstants.kRightMotorPort, MotorType.kBrushed);
 
   private final DifferentialDrive m_drive = new DifferentialDrive(m_leftMotor::set, m_rightMotor::set);
 

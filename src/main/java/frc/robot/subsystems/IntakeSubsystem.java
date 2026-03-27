@@ -11,7 +11,7 @@ import frc.robot.Constants.IntakeConstants;
 
 public class IntakeSubsystem extends SubsystemBase {
 
-  private final SparkMax m_intakeMotor = new SparkMax(IntakeConstants.kIntakeMotorPort, MotorType.kBrushless);
+  private final SparkMax m_intakeMotor = new SparkMax(IntakeConstants.kIntakeMotorPort, MotorType.kBrushed);
   private boolean m_running = false;
 
   /** A tuşuna basıldığında çalışır/durur (toggle) */

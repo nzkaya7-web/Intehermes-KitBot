@@ -11,7 +11,7 @@ import frc.robot.Constants.ShooterConstants;
 
 public class ShooterSubsystem extends SubsystemBase {
 
-  private final SparkMax m_shooterMotor = new SparkMax(ShooterConstants.kShooterMotorPort, MotorType.kBrushless);
+  private final SparkMax m_shooterMotor = new SparkMax(ShooterConstants.kShooterMotorPort, MotorType.kBrushed);
   private boolean m_running = false;
 
   /** B tuşuna basıldığında çalışır/durur (toggle) */

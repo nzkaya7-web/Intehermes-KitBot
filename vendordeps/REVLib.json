@@ -1,0 +1,33 @@
+{
+  "fileName": "REVLib.json",
+  "name": "REVLib",
+  "version": "2026.0.2",
+  "frcYear": 2026,
+  "uuid": "3f48eb8c-75d2-4425-8571-de71d63e72d3",
+  "mavenUrls": [
+    "https://maven.revrobotics.com/"
+  ],
+  "jsonUrl": "https://software-metadata.revrobotics.com/REVLib-2026.json",
+  "javaDependencies": [
+    {
+      "groupId": "com.revrobotics.frc",
+      "artifactId": "REVLib-java",
+      "version": "2026.0.2"
+    }
+  ],
+  "jniDependencies": [
+    {
+      "groupId": "com.revrobotics.frc",
+      "artifactId": "REVLib-driver",
+      "version": "2026.0.2",
+      "skipInvalidPlatforms": true,
+      "isJar": false,
+      "validPlatforms": [
+        "windowsx86-64",
+        "linuxx86-64",
+        "linuxathena"
+      ]
+    }
+  ],
+  "cppDependencies": []
+}
